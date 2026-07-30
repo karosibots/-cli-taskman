@@ -1,0 +1,10 @@
+{
+  "name": "cli-taskman",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI todo list",
+  "main": "task.js",
+  "bin": {
+    "task": "./task.js"
+  },
+  "license": "MIT"
+}
